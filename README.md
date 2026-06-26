@@ -1,4 +1,31 @@
-## Hi there 👋
+## Hi there 👋 I'm Priyanshu Verma
+
+🎓 BCA Graduate (Awaiting Degree) | Aspiring Full Stack Developer
+
+🚀 Currently Learning MERN Stack | Building projects daily
+
+## 🛠️ Tech Stack
+- HTML | CSS | JavaScript
+- C | C++
+- GSAP | Locomotive Scroll
+- Git & GitHub
+- React.js (Learning)
+
+## 🌱 Currently Learning
+MERN Stack (MongoDB, Express.js, Node.js, React.js)
+
+## 📂 Projects
+- 🔗 [Lazarev Clone](https://priyanshuverma23.github.io/LAZAREV/)
+- 🔗 [Weather Dashboard](https://priyanshuverma23.github.io/weather-dashboard/)
+- 🔗 [Task Management App](https://priyanshuverma23.github.io/task-management-app/)
+- 🔗 [Tic Tac Toe](https://priyanshuverma23.github.io/TIC-TAC-TOE-GAME/)
+- 🔗 [Rock Paper Scissors](https://priyanshuverma23.github.io/rock-paper-scissor/)
+
+## 📍 Location
+Gurugram, Haryana
+
+## 📫 Connect with me
+[LinkedIn](your-linkedin-u
 
 <!--
 **Priyanshuverma23/PriyanshuVerma23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
