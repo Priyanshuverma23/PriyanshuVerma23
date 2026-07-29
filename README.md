@@ -15,7 +15,7 @@
 MERN Stack (MongoDB, Express.js, Node.js, React.js)
 
 ## 📂 Projects
-- 🔗 [Game_era]()
+- 🔗 [Game_era](https://timely-dragon-f038e1.netlify.app/)
 - 🔗 [Lazarev Recreated](https://priyanshuverma23.github.io/LAZAREV/)
 - 🔗 [Weather Dashboard](https://priyanshuverma23.github.io/weather-dashboard/)
 - 🔗 [Task Management App](https://priyanshuverma23.github.io/task-management-app/)
