@@ -15,11 +15,13 @@
 MERN Stack (MongoDB, Express.js, Node.js, React.js)
 
 ## 📂 Projects
-- 🔗 [Lazarev Clone](https://priyanshuverma23.github.io/LAZAREV/)
+- 🔗 [Game_era]()
+- 🔗 [Lazarev Recreated](https://priyanshuverma23.github.io/LAZAREV/)
 - 🔗 [Weather Dashboard](https://priyanshuverma23.github.io/weather-dashboard/)
 - 🔗 [Task Management App](https://priyanshuverma23.github.io/task-management-app/)
 - 🔗 [Tic Tac Toe](https://priyanshuverma23.github.io/TIC-TAC-TOE-GAME/)
 - 🔗 [Rock Paper Scissors](https://priyanshuverma23.github.io/rock-paper-scissor/)
+
 
 ## 📍 Location
 Gurugram, Haryana
