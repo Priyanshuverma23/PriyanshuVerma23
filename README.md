@@ -1,18 +1,17 @@
 ## Hi there 👋 I'm Priyanshu Verma
 
-🎓 BCA Graduate (Awaiting Degree) | Aspiring Full Stack Developer
+🎓 BCA Graduate (Awaiting Degree) | Aspiring Full Stack AI Developer
 
-🚀 Currently Learning MERN Stack | Building projects daily
+🚀 Currently Learning Backend | Building projects 
 
 ## 🛠️ Tech Stack
-- HTML | CSS | JavaScript
-- C | C++
-- GSAP | Locomotive Scroll
+- HTML | CSS | JavaScript | React | Tailwind CSS
+- GSAP 
 - Git & GitHub
-- React.js (Learning)
+  
 
 ## 🌱 Currently Learning
-MERN Stack (MongoDB, Express.js, Node.js, React.js)
+Backend (Python,FastAPI,GenAI)
 
 ## 📂 Projects
 - 🔗 [Game_era](https://timely-dragon-f038e1.netlify.app/)
